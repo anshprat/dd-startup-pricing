@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="20" fill="#632ca6"/>
+  <!-- Dollar sign made from paths -->
+  <path d="M 58 28 L 70 28 L 70 34 Q 82 36 88 44 Q 94 52 88 60 Q 82 68 70 68 L 70 80 Q 78 78 82 74 L 90 82 Q 84 88 70 92 L 70 100 L 58 100 L 58 92 Q 46 90 40 82 Q 34 74 40 66 Q 46 58 58 58 L 58 46 Q 52 48 48 52 L 40 44 Q 46 38 58 34 Z M 58 70 Q 50 72 50 76 Q 50 80 58 80 Z M 70 46 L 70 56 Q 78 54 78 50 Q 78 46 70 46 Z" fill="white"/>
+</svg>

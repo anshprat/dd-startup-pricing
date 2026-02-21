@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Datadog Startup Pricing Calculator",
+  "version": "1.0.0",
+  "description": "Overlays estimated costs on the Datadog billing/usage page using on-demand pricing rates. Useful for startup plan users where total costs are hidden due to credits.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.datadoghq.com/billing/usage*"
+      ],
+      "js": ["pricing.js", "content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

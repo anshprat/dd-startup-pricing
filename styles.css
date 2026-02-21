@@ -1,0 +1,132 @@
+/* ── Datadog Startup Pricing Calculator overlay styles ── */
+
+.dd-price-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #632ca6;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.4;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.dd-price-badge--zero {
+  background: #444;
+  opacity: 0.5;
+}
+
+.dd-price-badge__rate {
+  font-weight: 400;
+  opacity: 0.8;
+  font-size: 10px;
+}
+
+/* ── Floating summary banner ── */
+
+#dd-pricing-banner {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 999999;
+  background: linear-gradient(135deg, #632ca6, #7b42c4);
+  color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-width: 320px;
+  max-width: 480px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+#dd-pricing-banner.collapsed .dd-banner__body {
+  display: none;
+}
+
+.dd-banner__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.dd-banner__title {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.dd-banner__total {
+  font-size: 20px;
+  font-weight: 800;
+  margin-left: 12px;
+}
+
+.dd-banner__toggle {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0 4px;
+  opacity: 0.8;
+}
+
+.dd-banner__toggle:hover {
+  opacity: 1;
+}
+
+.dd-banner__body {
+  padding: 0 16px 12px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.dd-banner__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.dd-banner__table th {
+  text-align: left;
+  padding: 4px 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.dd-banner__table td {
+  padding: 4px 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dd-banner__table td:last-child {
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dd-banner__table tr:last-child td {
+  border-bottom: none;
+}
+
+.dd-banner__table tr.dd-banner__row--zero td {
+  opacity: 0.4;
+}
+
+.dd-banner__footer {
+  padding: 8px 16px;
+  background: rgba(0, 0, 0, 0.15);
+  font-size: 10px;
+  opacity: 0.7;
+  text-align: center;
+}
